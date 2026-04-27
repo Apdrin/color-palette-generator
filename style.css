@@ -45,6 +45,11 @@ h1::after {
   border-radius: 2px;
 }
 
+.btn-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
 #generate-btn {
   background: linear-gradient(45deg, #667eea, #764ba2);
   color: white;
@@ -93,7 +98,7 @@ h1::after {
   padding: 0.7rem;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: space-evenly;
   font-size: 0.9rem;
 }
 
@@ -102,7 +107,8 @@ h1::after {
   letter-spacing: 0.5px;
 }
 
-.copy-btn {
+.copy-btn,
+.lock-btn {
   cursor: pointer;
   color: #64748b;
   transition: color 0.2s;
